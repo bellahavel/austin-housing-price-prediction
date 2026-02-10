@@ -38,8 +38,6 @@ The raw dataset is stored in `data/raw.csv`, and the cleaned dataset used for mo
 Source: [Austin Housing Prices (Kaggle)](https://www.kaggle.com/datasets/ericpierce/austinhousingprices)  
 License: See the dataset page for usage terms.
 
-The raw listings file is included in this repository as `data/raw.csv`. The original data source and license are not documented in the repo yet. If you know the source, add a link and license terms here to make reuse clear.
-
 ---
 
 ## How to Run
@@ -173,6 +171,8 @@ Potential extensions of this project include:
 
 ```text
 austin-housing-price-prediction/
+├── assets/
+│   └── results.svg
 ├── data/
 │   ├── raw.csv
 │   └── cleaned.csv
