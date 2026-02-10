@@ -1,5 +1,11 @@
 # Austin Housing Price Prediction
 
+[![Python](https://img.shields.io/badge/Python-3.14.0-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![pandas](https://img.shields.io/badge/pandas-1.x-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+
+Predict Austin, TX home prices using real listing data and compare linear vs nonlinear regression models.
+
 ## Project Overview
 
 The goal of this project is to predict housing prices in Austin, Texas using publicly available real estate data. By analyzing property characteristics such as square footage, number of bedrooms, and geographic location, this project evaluates how well regression and machine learning models explain variation in home prices.
@@ -23,7 +29,30 @@ The dataset contains residential housing listings from the Austin, TX area. Each
 - Zip code
 - Latitude and longitude
 
-The raw dataset is stored in `data/raw.csv`, and the cleaned dataset used for modeling is saved as `data/cleaned.csv`.
+The raw dataset is stored in `data/raw.csv`, and the cleaned dataset used for modeling is saved as `data/cleaned.csv`. The cleaned file excludes derived features like `log_price`.
+
+---
+
+## Data Source and License
+
+Source: [Austin Housing Prices (Kaggle)](https://www.kaggle.com/datasets/ericpierce/austinhousingprices)  
+License: See the dataset page for usage terms.
+
+The raw listings file is included in this repository as `data/raw.csv`. The original data source and license are not documented in the repo yet. If you know the source, add a link and license terms here to make reuse clear.
+
+---
+
+## How to Run
+
+1. Create and activate a virtual environment (optional but recommended).
+2. Reproducibility: tested with Python 3.14.0.
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run notebooks in order: `notebooks/01_eda.ipynb`, `notebooks/02_cleaning.ipynb`, `notebooks/03_modeling.ipynb`.
 
 ---
 
@@ -85,6 +114,18 @@ Regularization techniques (L1 and L2 penalties) are used to control model comple
 ---
 
 ## Results
+
+**Results snapshot (test set, log-price):**
+
+| Model | RMSE (log price) | R² |
+| --- | --- |
+| Baseline (mean) | 0.538 | — |
+| Linear Regression | 0.379 | 0.504 |
+| Ridge | 0.379 | 0.504 |
+| Lasso | 0.379 | 0.504 |
+| Random Forest | 0.283 | 0.723 |
+
+![Model performance](assets/results.svg)
 
 Linear regression significantly improves performance over the baseline model, achieving an R² of approximately **0.50**. Ridge and Lasso regression yield nearly identical results, indicating limited overfitting and moderate feature correlation.
 

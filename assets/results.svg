@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='380' viewBox='0 0 760 380'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='60' y='40' font-family='Arial, sans-serif' font-size='18' fill='#111827'>Model R² (test set)</text>
+<line x1='60' y1='320' x2='700' y2='320' stroke='#111827' stroke-width='1'/>
+<line x1='60' y1='60' x2='60' y2='320' stroke='#111827' stroke-width='1'/>
+<line x1='54' y1='320.0' x2='60' y2='320.0' stroke='#111827' stroke-width='1'/>
+<text x='50' y='324.0' text-anchor='end' font-family='Arial, sans-serif' font-size='12' fill='#111827'>0.0</text>
+<line x1='54' y1='190.0' x2='60' y2='190.0' stroke='#111827' stroke-width='1'/>
+<text x='50' y='194.0' text-anchor='end' font-family='Arial, sans-serif' font-size='12' fill='#111827'>0.5</text>
+<line x1='54' y1='60.0' x2='60' y2='60.0' stroke='#111827' stroke-width='1'/>
+<text x='50' y='64.0' text-anchor='end' font-family='Arial, sans-serif' font-size='12' fill='#111827'>1.0</text>
+<rect x='92.0' y='188.96' width='96.0' height='131.04' fill='#2563eb'/>
+<text x='140.0' y='340' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#111827'>Linear</text>
+<text x='140.0' y='182.96' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#111827'>0.504</text>
+<rect x='252.0' y='188.96' width='96.0' height='131.04' fill='#2563eb'/>
+<text x='300.0' y='340' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#111827'>Ridge</text>
+<text x='300.0' y='182.96' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#111827'>0.504</text>
+<rect x='412.0' y='188.96' width='96.0' height='131.04' fill='#2563eb'/>
+<text x='460.0' y='340' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#111827'>Lasso</text>
+<text x='460.0' y='182.96' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#111827'>0.504</text>
+<rect x='572.0' y='132.02' width='96.0' height='187.98' fill='#2563eb'/>
+<text x='620.0' y='340' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#111827'>Random Forest</text>
+<text x='620.0' y='126.02000000000001' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#111827'>0.723</text>
+</svg>
